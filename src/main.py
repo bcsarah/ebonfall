@@ -1,16 +1,27 @@
 """
 @author bcsarah@main.py
 
-this file contains the main function
-dont change this file if you don't know what you're doing
+esse arquivo contém a função main
+não o altere se você não sabe o que está fazendo
 """
 
 from aux import *
+from game import *
+from opt import *
 
 
 # === [ MAIN ] === #
 def main():
-    print_hello_world()
+    match criar_cabecalho("Ebonfall", \
+                          "Bem-vindo à Ebonfall!\nPreparado para começar sua aventura?", \
+                          ["Jogar", "Opções", "Sair"]):
+
+        case 1:
+            jogar()
+        case 2:
+            opcoes()
+        case 3:
+            exit(0)
 
 if __name__ == '__main__':
     main()
